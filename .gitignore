@@ -1,0 +1,29 @@
+# Unreal Engine 5 Project .gitignore
+# Generated binaries, caches, and local IDE artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+*.log
+*.pdb
+*.tmp
+*.bak
+# Platform packaging outputs (keep release manifests separately)
+Packaged/
+Android_ASTC/
+Windows/
+# OS files
+.DS_Store
+Thumbs.db
